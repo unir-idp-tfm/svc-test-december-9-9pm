@@ -1,0 +1,12 @@
+site_name: test-december-9-9pm
+site_description: "prueba servicio diciembre 9 9:23PM"
+repo_url: https://github.com/unir-idp-tfm/svc-test-december-9-9pm
+edit_uri: edit/main/docs/
+
+nav:
+  - Inicio: index.md
+  - Desarrollo: desarrollo.md
+  - Despliegue: despliegue.md
+
+plugins:
+  - techdocs-core
